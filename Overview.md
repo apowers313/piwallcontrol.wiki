@@ -2,7 +2,7 @@ This project was created for managing a new [PiWall](http://www.piwall.co.uk/) i
 
 My setup was a 4 TV PiWall with two Visio 40" TVs hung in landscape orientation and two hung in portrait orientation.
 
-Here are some of the things you are going to know:
+Here are some of the things you are going need to know:
 
 1. [Equipment list](https://github.com/apowers313/piwallcontrol/wiki/Equipment-List)
 2. Installing Raspberry Pis and associated software
