@@ -13,14 +13,14 @@
 - `iwconfig` - make sure wireless is available
 - `sudo vi /etc/network/interfaces` - setup network interface (examples below)
 
-### Example WiFi DHCP Config
+Example WiFi DHCP Config
 
 > auto wlan0<br>
 > allow-hotplug wlan0<br>
 > iface wlan0 inet manual<br>
 > wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf<br>
 
-### Example WiFi Static IP Config
+Example WiFi Static IP Config
 
 > auto wlan0<br>
 > iface wlan0 inet static<br>
