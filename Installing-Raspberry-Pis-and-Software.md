@@ -5,6 +5,7 @@
 1. [Configure Main Pi as a gateway](http://qcktech.blogspot.com/2012/08/raspberry-pi-as-router.html)
 1. Boot tiles and setup static IPs in DHCP server for each tile
 1. [Install the PiWall Software](http://www.piwall.co.uk/information/installation) on the Main Pi and all the tiles
+1. Add `.pitile` to each tile
 1. [Install PiWallControl](https://github.com/apowers313/piwallcontrol)
 
 ## Configure WiFi
@@ -127,3 +128,8 @@ Example WPA config
 >  }<br>
 > ...<br>
 >}<br>
+
+## Example .pitile
+
+>[tile]<br>
+>id=pi1
