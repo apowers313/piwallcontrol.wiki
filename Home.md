@@ -5,7 +5,7 @@ My setup was a 4 TV PiWall with two Visio 40" TVs hung in landscape orientation 
 Here are some of the things you are going need to know:
 
 1. [Equipment list](https://github.com/apowers313/piwallcontrol/wiki/Equipment-List)
-2. Installing Raspberry Pis and associated software
+2. [Installing Raspberry Pis and associated software](https://github.com/apowers313/piwallcontrol/wiki/Installing-Raspberry-Pis-and-Software)
 3. Mounting TVs and running wires
 4. The scripts I had to create (this GitHub repo)
 5. Calibration and content
